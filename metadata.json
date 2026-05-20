@@ -1,0 +1,6 @@
+{
+  "name": "Anant Heart Hospital",
+  "description": "Expert Cardiac Care in Bhopal, featuring top cardiologists, advanced diagnostics, and 24/7 emergency services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
